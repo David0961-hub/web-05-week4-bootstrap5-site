@@ -1,0 +1,30 @@
+/* Небольшие правки поверх Bootstrap: своя тема и пара утилит. */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #212529;
+}
+
+.hero-section {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.stat-box {
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+/* modal заполняется данными из атрибутов data-bs-title / data-bs-body */
+.modal-body {
+  color: #495057;
+}
+
+footer a.link-light:hover {
+  text-decoration: underline !important;
+}
