@@ -15,6 +15,17 @@ stylesheet-ка `assets/styles.css` содержит пару правок по�
 gutters `g-4`, выравнивание `align-items-center` и `justify-content-between`,
 а также `order-*` в hero и в секции контактов.
 
+## Репозиторий и GitHub Pages
+
+- Репозиторий: https://github.com/David0961-hub/web-05-week4-bootstrap5-site
+- Сайт: https://david0961-hub.github.io/web-05-week4-bootstrap5-site/
+
+Статус проверен 18.12.2026 через `gh api repos/David0961-hub/web-05-week4-bootstrap5-site/pages`:
+`status: built`, источник `main` / `/ (root)`. По HTTP: корень — `200`,
+`assets/styles.css`, `assets/site.js`, `assets/logo.svg`, `assets/hero.svg`,
+`assets/icon-web.svg`, `assets/icon-mobile.svg`, `assets/icon-cloud.svg` —
+все `200`. CSS и JS Bootstrap 5.3.8 с CDN тоже отдаются с кодом `200`.
+
 ## Данные студента в файлах
 
 - В футере `index.html`: подставлено `Yuhta, group CS-1-26`.
